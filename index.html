@@ -1,9 +1,9 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>كزيوني فرصة لملابس الأطفال</title>
+    <title>كزيوني فرصة</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -47,6 +47,14 @@
         .card:hover {
             transform: translateY(-5px);
         }
+        .product-img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            background-color: #fff0f5;
+        }
         .icon-box {
             font-size: 65px;
             background-color: #fff0f5;
@@ -81,6 +89,8 @@
             font-weight: bold;
             font-size: 15px;
             width: 85%;
+            border: none;
+            cursor: pointer;
             transition: background-color 0.2s;
         }
         .btn-whatsapp:hover {
@@ -99,51 +109,50 @@
 <body>
 
 <header>
-    <h1>كزيوني فرصة لملابس الأطفال</h1>
-    <p>أجمل تشكيلة من ملابس الأطفال العصرية بأفضل الأسعار</p>
+    <h1>كزيوني فرصة</h1>
+    <p>تشكيلة مميزة من الملابس النسائية وملابس الأطفال بأفضل الأسعار</p>
 </header>
 
 <div class="container">
-    <!-- المنتج الأول -->
+    <!-- المنتج الأول (حقيقي بالصورة) -->
+    <div class="card">
+        <img src="IMG-20261205-WA0010.jpg" alt="بجامة نسائية 3 قطع" class="product-img">
+        <div class="title">بجامة نسائية 3 قطع</div>
+        <div class="details">خامة مريحة وجودة عالية - متوفرة الآن</div>
+        <div class="price">135 د.ل</div>
+        <button class="btn-whatsapp" onclick="orderWhatsApp('بجامة نسائية 3 قطع')">اطلب الآن عبر واتساب</button>
+    </div>
+
+    <!-- المنتج الثاني -->
     <div class="card">
         <div class="icon-box">👕</div>
         <div class="title">طقم ترنج قطني ولادي</div>
         <div class="details">المقاسات المتوفرة: من 2 إلى 6 سنوات</div>
         <div class="price">65 د.ل</div>
-        <a class="btn-whatsapp" href="https://wa.me" target="_blank">اطلب الآن عبر واتساب</a>
+        <button class="btn-whatsapp" onclick="orderWhatsApp('طقم ترنج قطني ولادي')">اطلب الآن عبر واتساب</button>
     </div>
 
-    <!-- المنتج الثاني -->
+    <!-- المنتج الثالث -->
     <div class="card">
         <div class="icon-box">👗</div>
         <div class="title">فستان بناتي أنيق</div>
         <div class="details">المقاسات المتوفرة: من 3 إلى 8 سنوات</div>
         <div class="price">85 د.ل</div>
-        <a class="btn-whatsapp" href="https://wa.me" target="_blank">اطلب الآن عبر واتساب</a>
-    </div>
-
-    <!-- المنتج الثالث -->
-    <div class="card">
-        <div class="icon-box">🧥</div>
-        <div class="title">جاكيت شتوي مبطن</div>
-        <div class="details">المقاسات المتوفرة: من 4 إلى 10 سنوات</div>
-        <div class="price">110 د.ل</div>
-        <a class="btn-whatsapp" href="https://wa.me" target="_blank">اطلب الآن عبر واتساب</a>
-    </div>
-
-    <!-- المنتج الرابع -->
-    <div class="card">
-        <div class="icon-box">👟</div>
-        <div class="title">حذاء رياضي مريح للأطفال</div>
-        <div class="details">المقاسات المتوفرة: من 25 إلى 32</div>
-        <div class="price">55 د.ل</div>
-        <a class="btn-whatsapp" href="https://wa.me" target="_blank">اطلب الآن عبر واتساب</a>
+        <button class="btn-whatsapp" onclick="orderWhatsApp('فستان بناتي أنيق')">اطلب الآن عبر واتساب</button>
     </div>
 </div>
 
 <footer>
-    جميع الحقوق محفوظة &copy; كزيوني فرصة لملابس الأطفال
+    جميع الحقوق محفوظة &copy; كزيوني فرصة
 </footer>
+
+<script>
+    function orderWhatsApp(productName) {
+        var phone = "218911760949";
+        var text = encodeURIComponent("مرحباً كزيوني فرصة، أرغب في طلب: " + productName);
+        window.open("https://wa.me" + phone + "?text=" + text, "_blank");
+    }
+</script>
 
 </body>
 </html>
