@@ -129,7 +129,7 @@
         <div class="title">طقم ترنج قطني ولادي</div>
         <div class="details">المقاسات المتوفرة: من 2 إلى 6 سنوات</div>
         <div class="price">65 د.ل</div>
-        <button class="btn-whatsapp" onclick="orderWhatsApp('طقم ترنج قطني ولادي')">اطلب الآن عبر واتساب</button>
+        <button هل class="btn-whatsapp" onclick="orderWhatsApp('طقم ترنج قطني ولادي')">اطلب الآن عبر واتساب</button>
     </div>
 
     <!-- المنتج الثالث -->
@@ -150,7 +150,7 @@
     function orderWhatsApp(productName) {
         var phone = "218911760949";
         var text = encodeURIComponent("مرحباً كزيوني فرصة، أرغب في طلب: " + productName);
-        window.open("https://wa.me" + phone + "?text=" + text, "_blank");
+        window.open("https://wa.me/" + phone + "?text=" + text, "_blank");
 
     }
 </script>
